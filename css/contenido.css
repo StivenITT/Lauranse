@@ -1,0 +1,50 @@
+
+body{
+user-select: none;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('/Imagenes/chamarras-de-plumas-como-usar-en-invierno.webp') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: clamp(24px, 5vw, 64px);
+  font-family: Impact, sans-serif;
+}
+
+.hero-content p {
+  font-size: clamp(14px, 2vw, 24px);
+  margin: 10px 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #ff9900;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.btn:hover {
+  background: #cc7a00;
+}
